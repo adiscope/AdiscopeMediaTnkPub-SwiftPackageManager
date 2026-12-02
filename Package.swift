@@ -5,7 +5,7 @@ import PackageDescription
 
 let package = Package(
     name: "AdiscopeMediaTnkPub",
-    platforms: [.iOS(.v12)],
+    platforms: [.iOS(.v15)],
     products: [
         .library(
             name: "AdiscopeMediaTnkPub",
@@ -23,13 +23,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AdiscopeMediaTnkPub",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/AdiscopeMediaTnkPub.zip",
-            checksum: "1973b6c15313cf759430726d8dd7ba36851858716e67753bad7c898323d730c8"
+            url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SwiftPackageManager/releases/download/5.7.0-rc.1/AdiscopeMediaTnkPub.xcframework.zip",
+            checksum: "1fa5cf68b0425fa4e59f0ef9b75c62480e8a8521a5e8b704e23cff2af470f7b8"
         ),
         .binaryTarget(
             name: "TnkPubSdk",
-            url: "https://github.com/adiscope/Adiscope-iOS-Sample/releases/download/5.6.0/TnkPubSdk.xcframework.zip",
-            checksum: "8a3325b8dd1a782dedf84175a52f19858a2ba78ab963d266e100a1c0405f676b"
+            url: "https://github.com/adiscope/AdiscopeMediaTnkPub-SwiftPackageManager/releases/download/5.7.0-rc.1/TnkPubSdk.xcframework.zip",
+            checksum: "202f95101e7f4153f6922825464c7292719cc01a754a06dfb79529ba974163e2"
         ),
     ]
 )
